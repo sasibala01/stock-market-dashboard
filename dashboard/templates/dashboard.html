@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Stock Dashboard</title>
+<script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 p-5">
+<div class="max-w-4xl mx-auto bg-white p-5 rounded shadow">
+<h1 class="text-2xl font-bold">{{ name }} - ₹{{ price }}</h1>
+<form class="my-4">
+<input name="symbol" value="{{ symbol }}" class="border p-2 rounded">
+<button class="bg-blue-600 text-white px-4 py-2 rounded">Search</button>
+</form>
+<div>{{ chart|safe }}</div>
+</div>
+</body>
+</html>
